@@ -1,0 +1,140 @@
+[
+  {
+    "width": 960.009448818898,
+    "height": 540.0,
+    "links": [
+      {
+        "name": "KRASCENDO-2",
+        "nctId": "NCT06793215",
+        "url": "https://clinicaltrials.gov/study/NCT06793215",
+        "x": 58.56067,
+        "y": 27.14963,
+        "width": 10.7376,
+        "height": 2.05241
+      },
+      {
+        "name": "ARTEMIDE-Lung02",
+        "nctId": "NCT06692738",
+        "url": "https://clinicaltrials.gov/study/NCT06692738",
+        "x": 58.42192,
+        "y": 34.61944,
+        "width": 14.11257,
+        "height": 2.68759
+      },
+      {
+        "name": "ARTEMIDE-Lung03",
+        "nctId": "NCT06627647",
+        "url": "https://clinicaltrials.gov/study/NCT06627647",
+        "x": 58.42192,
+        "y": 42.08407,
+        "width": 14.10069,
+        "height": 2.68759
+      },
+      {
+        "name": "BI-1206 (18-BI-1206-03)",
+        "nctId": "NCT04219254",
+        "url": "https://clinicaltrials.gov/study/NCT04219254",
+        "x": 58.55182,
+        "y": 49.5487,
+        "width": 17.29264,
+        "height": 2.46185
+      },
+      {
+        "name": "CA052-1000",
+        "nctId": "NCT07680764",
+        "url": "https://clinicaltrials.gov/study/NCT07680764",
+        "x": 58.50755,
+        "y": 57.01852,
+        "width": 8.70023,
+        "height": 2.05241
+      },
+      {
+        "name": "PACCELIO",
+        "nctId": "NCT06102057",
+        "url": "https://clinicaltrials.gov/study/NCT06102057",
+        "x": 58.55182,
+        "y": 64.48296,
+        "width": 7.29472,
+        "height": 2.05241
+      },
+      {
+        "name": "DuCoRa-SCLC",
+        "nctId": "NCT06223711",
+        "url": "https://clinicaltrials.gov/study/NCT06223711",
+        "x": 58.55182,
+        "y": 71.95796,
+        "width": 10.1323,
+        "height": 2.04722
+      }
+    ]
+  },
+  {
+    "width": 960.009448818898,
+    "height": 540.0,
+    "links": [
+      {
+        "name": "ARTEMIDE-Lung02",
+        "nctId": "NCT06692738",
+        "url": "https://clinicaltrials.gov/study/NCT06692738",
+        "x": 84.03688,
+        "y": 28.99204,
+        "width": 8.44919,
+        "height": 1.7113
+      },
+      {
+        "name": "ARTEMIDE-Lung03",
+        "nctId": "NCT06627647",
+        "url": "https://clinicaltrials.gov/study/NCT06627647",
+        "x": 84.03688,
+        "y": 37.6587,
+        "width": 8.45221,
+        "height": 1.7113
+      },
+      {
+        "name": "BI-1206 (18-BI-1206-03)",
+        "nctId": "NCT04219254",
+        "url": "https://clinicaltrials.gov/study/NCT04219254",
+        "x": 84.03688,
+        "y": 46.32537,
+        "width": 8.47283,
+        "height": 1.7113
+      },
+      {
+        "name": "CA052-1000",
+        "nctId": "NCT07680764",
+        "url": "https://clinicaltrials.gov/study/NCT07680764",
+        "x": 84.03688,
+        "y": 54.99204,
+        "width": 8.47283,
+        "height": 1.7113
+      },
+      {
+        "name": "KRASCENDO-2",
+        "nctId": "NCT06793215",
+        "url": "https://clinicaltrials.gov/study/NCT06793215",
+        "x": 84.03688,
+        "y": 63.6587,
+        "width": 8.4344,
+        "height": 1.7113
+      },
+      {
+        "name": "PACCELIO",
+        "nctId": "NCT06102057",
+        "url": "https://clinicaltrials.gov/study/NCT06102057",
+        "x": 84.03688,
+        "y": 72.32537,
+        "width": 8.45221,
+        "height": 1.7113
+      },
+      {
+        "name": "DuCoRa-SCLC",
+        "nctId": "NCT06223711",
+        "url": "https://clinicaltrials.gov/study/NCT06223711",
+        "x": 84.03688,
+        "y": 80.99204,
+        "width": 8.28981,
+        "height": 1.7113
+      }
+    ]
+  }
+]
