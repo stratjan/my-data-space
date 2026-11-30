@@ -21,6 +21,10 @@ interface Study {
   exclusion?: string[];
 }
 
+export function retainedProjects<T extends { id: string }>(studies: T[]): T[] {
+  return studies.filter((study) => study.id === "schnueffelhunde" || study.id === "biobank-stammzellen");
+}
+
 function StudyCard({ study }: { study: Study }) {
   return (
     <div className="rounded-lg bg-card border border-border p-5 flex items-start gap-3">
@@ -50,7 +54,7 @@ export default function Studies() {
         const r = await fetch("/studies/studies.json", { cache: "no-store" });
         if (r.ok && (r.headers.get("content-type") || "").includes("json")) {
           const data = await r.json();
-          setStudies(Array.isArray(data) ? data : data.items || []);
+          setStudies(retainedProjects(Array.isArray(data) ? data : data.items || []));
         }
       } catch { /* ignore */ }
     })();
